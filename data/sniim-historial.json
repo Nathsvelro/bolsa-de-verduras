@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:18:44.672Z",
+  "updatedAt": "2026-12-07T18:53:27.290Z",
   "products": {
     "jitomate": {
       "series": [
@@ -962,6 +962,21 @@
           "varieties": [
             "Tomate Saladette"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 72,
+          "min": 63.85,
+          "max": 82.5,
+          "n": 3,
+          "presentations": [
+            "Caja de 12 kg.",
+            "Caja de 13 kg.",
+            "Caja de 25 kg."
+          ],
+          "varieties": [
+            "Tomate Saladette"
+          ]
         }
       ]
     },
@@ -1788,6 +1803,19 @@
         },
         {
           "date": "2026-12-04",
+          "price": 19,
+          "min": 16,
+          "max": 35,
+          "n": 1,
+          "presentations": [
+            "Arpilla de 30 kg."
+          ],
+          "varieties": [
+            "Cebolla Bola"
+          ]
+        },
+        {
+          "date": "2026-12-07",
           "price": 19,
           "min": 16,
           "max": 35,
@@ -2634,6 +2662,19 @@
           "varieties": [
             "Lechuga Romanita grande"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8.33,
+          "min": 7.5,
+          "max": 10,
+          "n": 1,
+          "presentations": [
+            "Docena"
+          ],
+          "varieties": [
+            "Lechuga Romanita grande"
+          ]
         }
       ]
     },
@@ -3460,6 +3501,19 @@
         },
         {
           "date": "2026-12-04",
+          "price": 28,
+          "min": 25,
+          "max": 30,
+          "n": 1,
+          "presentations": [
+            "Arpilla de 50 kg."
+          ],
+          "varieties": [
+            "Papa Alpha"
+          ]
+        },
+        {
+          "date": "2026-12-07",
           "price": 28,
           "min": 25,
           "max": 30,
@@ -4306,6 +4360,19 @@
           "varieties": [
             "Chile Serrano"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 40,
+          "min": 30,
+          "max": 55,
+          "n": 1,
+          "presentations": [
+            "Arpilla de 30 kg."
+          ],
+          "varieties": [
+            "Chile Serrano"
+          ]
         }
       ]
     },
@@ -5135,6 +5202,19 @@
           "price": 35,
           "min": 25,
           "max": 50,
+          "n": 1,
+          "presentations": [
+            "Arpilla de 30 kg."
+          ],
+          "varieties": [
+            "Chile Jalapeño"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 33,
+          "min": 25,
+          "max": 40,
           "n": 1,
           "presentations": [
             "Arpilla de 30 kg."
@@ -6042,6 +6122,20 @@
           "varieties": [
             "Zanahoria mediana"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 6.55,
+          "min": 5.2,
+          "max": 7.92,
+          "n": 2,
+          "presentations": [
+            "Arpilla de 24 kg.",
+            "Arpilla de 25 kg."
+          ],
+          "varieties": [
+            "Zanahoria mediana"
+          ]
         }
       ]
     },
@@ -6870,6 +6964,19 @@
           "date": "2026-12-04",
           "price": 9.55,
           "min": 8.18,
+          "max": 10.45,
+          "n": 1,
+          "presentations": [
+            "Caja de 22 kg."
+          ],
+          "varieties": [
+            "Pepino"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9.09,
+          "min": 8.64,
           "max": 10.45,
           "n": 1,
           "presentations": [
@@ -7714,6 +7821,19 @@
           "varieties": [
             "Calabacita Italiana"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 18,
+          "min": 16.8,
+          "max": 19.2,
+          "n": 1,
+          "presentations": [
+            "Caja de 25 kg."
+          ],
+          "varieties": [
+            "Calabacita Italiana"
+          ]
         }
       ]
     },
@@ -8543,6 +8663,19 @@
           "price": 14,
           "min": 12,
           "max": 16,
+          "n": 1,
+          "presentations": [
+            "Kilogramo"
+          ],
+          "varieties": [
+            "Brócoli"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 15,
+          "min": 13,
+          "max": 18,
           "n": 1,
           "presentations": [
             "Kilogramo"
@@ -9386,6 +9519,19 @@
           "varieties": [
             "Elote grande"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8.33,
+          "min": 7.5,
+          "max": 10,
+          "n": 1,
+          "presentations": [
+            "Docena"
+          ],
+          "varieties": [
+            "Elote grande"
+          ]
         }
       ]
     },
@@ -10215,6 +10361,19 @@
           "price": 35.56,
           "min": 32.22,
           "max": 37.78,
+          "n": 1,
+          "presentations": [
+            "Caja de 9 kg."
+          ],
+          "varieties": [
+            "Aguacate Hass"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 36.67,
+          "min": 33.33,
+          "max": 38.89,
           "n": 1,
           "presentations": [
             "Caja de 9 kg."
@@ -11250,6 +11409,22 @@
             "Limón c/semilla # 4",
             "Limón c/semilla # 5"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 15.79,
+          "min": 7.89,
+          "max": 18.5,
+          "n": 3,
+          "presentations": [
+            "Arpilla de 19 kg.",
+            "Caja de 20 kg."
+          ],
+          "varieties": [
+            "Limón c/semilla # 3",
+            "Limón c/semilla # 4",
+            "Limón c/semilla # 5"
+          ]
         }
       ]
     },
@@ -12139,6 +12314,20 @@
         },
         {
           "date": "2026-12-04",
+          "price": 46.95,
+          "min": 34.21,
+          "max": 58.82,
+          "n": 2,
+          "presentations": [
+            "Caja de 19 kg.",
+            "Caja de 17 kg."
+          ],
+          "varieties": [
+            "Manzana Red Delicious"
+          ]
+        },
+        {
+          "date": "2026-12-07",
           "price": 46.95,
           "min": 34.21,
           "max": 58.82,
@@ -13050,6 +13239,20 @@
             "Plátano Chiapas",
             "Plátano Tabasco"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10.555,
+          "min": 8.33,
+          "max": 13.33,
+          "n": 2,
+          "presentations": [
+            "Caja de 18 kg."
+          ],
+          "varieties": [
+            "Plátano Chiapas",
+            "Plátano Tabasco"
+          ]
         }
       ]
     },
@@ -13877,6 +14080,19 @@
         {
           "date": "2026-12-04",
           "price": 7.3,
+          "min": 7,
+          "max": 7.8,
+          "n": 1,
+          "presentations": [
+            "Kilogramo"
+          ],
+          "varieties": [
+            "Naranja Valencia mediana"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 7.5,
           "min": 7,
           "max": 7.8,
           "n": 1,
@@ -15259,6 +15475,19 @@
           "varieties": [
             "Fresa"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "price": 56.25,
+          "min": 50,
+          "max": 62.5,
+          "n": 1,
+          "presentations": [
+            "Caja de 8 kg."
+          ],
+          "varieties": [
+            "Fresa"
+          ]
         }
       ]
     },
@@ -16085,6 +16314,19 @@
         },
         {
           "date": "2026-12-04",
+          "price": 81.25,
+          "min": 75,
+          "max": 93.75,
+          "n": 1,
+          "presentations": [
+            "Caja de 8 kg."
+          ],
+          "varieties": [
+            "Uva sin semilla"
+          ]
+        },
+        {
+          "date": "2026-12-07",
           "price": 81.25,
           "min": 75,
           "max": 93.75,
