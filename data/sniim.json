@@ -1,29 +1,14 @@
 {
-  "fetchedAt": "2026-12-19T05:39:13.712Z",
-  "url": "https://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=05%2F12%2F2026&fechaFinal=18%2F12%2F2026&ProductoId=-1&OrigenId=-1&DestinoId=100&PreciosPorId=2&RegistrosPorPagina=5000",
+  "fetchedAt": "2026-12-21T14:43:25.002Z",
+  "url": "https://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=08%2F12%2F2026&fechaFinal=21%2F12%2F2026&ProductoId=-1&OrigenId=-1&DestinoId=100&PreciosPorId=2&RegistrosPorPagina=5000",
   "window": {
-    "from": "2026-12-05",
-    "to": "2026-12-18"
+    "from": "2026-12-08",
+    "to": "2026-12-21"
   },
   "dataDate": "2026-12-18",
   "products": {
     "jitomate": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 72,
-          "min": 63.85,
-          "max": 82.5,
-          "n": 3,
-          "presentations": [
-            "Caja de 12 kg.",
-            "Caja de 13 kg.",
-            "Caja de 25 kg."
-          ],
-          "varieties": [
-            "Tomate Saladette"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 76,
@@ -164,19 +149,6 @@
     "cebolla": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 19,
-          "min": 16,
-          "max": 35,
-          "n": 1,
-          "presentations": [
-            "Arpilla de 30 kg."
-          ],
-          "varieties": [
-            "Cebolla Bola"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 19,
           "min": 16,
@@ -297,19 +269,6 @@
     },
     "lechuga": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 8.33,
-          "min": 7.5,
-          "max": 10,
-          "n": 1,
-          "presentations": [
-            "Docena"
-          ],
-          "varieties": [
-            "Lechuga Romanita grande"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 8.33,
@@ -432,19 +391,6 @@
     "papa": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 28,
-          "min": 25,
-          "max": 30,
-          "n": 1,
-          "presentations": [
-            "Arpilla de 50 kg."
-          ],
-          "varieties": [
-            "Papa Alpha"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 28,
           "min": 25,
@@ -565,19 +511,6 @@
     },
     "chile_serrano": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 40,
-          "min": 30,
-          "max": 55,
-          "n": 1,
-          "presentations": [
-            "Arpilla de 30 kg."
-          ],
-          "varieties": [
-            "Chile Serrano"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 40,
@@ -700,19 +633,6 @@
     "chile_jalapeno": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 33,
-          "min": 25,
-          "max": 40,
-          "n": 1,
-          "presentations": [
-            "Arpilla de 30 kg."
-          ],
-          "varieties": [
-            "Chile Jalapeño"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 35,
           "min": 25,
@@ -833,20 +753,6 @@
     },
     "zanahoria": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 6.55,
-          "min": 5.2,
-          "max": 7.92,
-          "n": 2,
-          "presentations": [
-            "Arpilla de 24 kg.",
-            "Arpilla de 25 kg."
-          ],
-          "varieties": [
-            "Zanahoria mediana"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 6.55,
@@ -978,19 +884,6 @@
     "pepino": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 9.09,
-          "min": 8.64,
-          "max": 10.45,
-          "n": 1,
-          "presentations": [
-            "Caja de 22 kg."
-          ],
-          "varieties": [
-            "Pepino"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 9.09,
           "min": 8.18,
@@ -1111,19 +1004,6 @@
     },
     "calabacita": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 18,
-          "min": 16.8,
-          "max": 19.2,
-          "n": 1,
-          "presentations": [
-            "Caja de 25 kg."
-          ],
-          "varieties": [
-            "Calabacita Italiana"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 17.6,
@@ -1246,19 +1126,6 @@
     "brocoli": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 15,
-          "min": 13,
-          "max": 18,
-          "n": 1,
-          "presentations": [
-            "Kilogramo"
-          ],
-          "varieties": [
-            "Brócoli"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 14,
           "min": 12,
@@ -1379,19 +1246,6 @@
     },
     "elote": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 8.33,
-          "min": 7.5,
-          "max": 10,
-          "n": 1,
-          "presentations": [
-            "Docena"
-          ],
-          "varieties": [
-            "Elote grande"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 8.33,
@@ -1514,19 +1368,6 @@
     "aguacate": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 36.67,
-          "min": 33.33,
-          "max": 38.89,
-          "n": 1,
-          "presentations": [
-            "Caja de 9 kg."
-          ],
-          "varieties": [
-            "Aguacate Hass"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 36.67,
           "min": 33.33,
@@ -1647,22 +1488,6 @@
     },
     "limon": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 15.79,
-          "min": 7.89,
-          "max": 18.5,
-          "n": 3,
-          "presentations": [
-            "Arpilla de 19 kg.",
-            "Caja de 20 kg."
-          ],
-          "varieties": [
-            "Limón c/semilla # 3",
-            "Limón c/semilla # 4",
-            "Limón c/semilla # 5"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 16.84,
@@ -1812,20 +1637,6 @@
     "manzana": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 46.95,
-          "min": 34.21,
-          "max": 58.82,
-          "n": 2,
-          "presentations": [
-            "Caja de 19 kg.",
-            "Caja de 17 kg."
-          ],
-          "varieties": [
-            "Manzana Red Delicious"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 46.95,
           "min": 34.21,
@@ -1955,20 +1766,6 @@
     },
     "platano": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 10.555,
-          "min": 8.33,
-          "max": 13.33,
-          "n": 2,
-          "presentations": [
-            "Caja de 18 kg."
-          ],
-          "varieties": [
-            "Plátano Chiapas",
-            "Plátano Tabasco"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 10.275,
@@ -2100,19 +1897,6 @@
     "naranja": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 7.5,
-          "min": 7,
-          "max": 7.8,
-          "n": 1,
-          "presentations": [
-            "Kilogramo"
-          ],
-          "varieties": [
-            "Naranja Valencia mediana"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 7,
           "min": 6.8,
@@ -2237,19 +2021,6 @@
     "fresa": {
       "series": [
         {
-          "date": "2026-12-07",
-          "price": 56.25,
-          "min": 50,
-          "max": 62.5,
-          "n": 1,
-          "presentations": [
-            "Caja de 8 kg."
-          ],
-          "varieties": [
-            "Fresa"
-          ]
-        },
-        {
           "date": "2026-12-08",
           "price": 56.25,
           "min": 52.5,
@@ -2370,19 +2141,6 @@
     },
     "uva": {
       "series": [
-        {
-          "date": "2026-12-07",
-          "price": 81.25,
-          "min": 75,
-          "max": 93.75,
-          "n": 1,
-          "presentations": [
-            "Caja de 8 kg."
-          ],
-          "varieties": [
-            "Uva sin semilla"
-          ]
-        },
         {
           "date": "2026-12-08",
           "price": 81.25,
