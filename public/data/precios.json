@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T06:26:31.076Z",
+  "generatedAt": "2026-12-24T06:37:08.894Z",
   "sources": {
     "sniim": {
       "id": "sniim",
@@ -8,8 +8,8 @@
       "url": "https://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx",
       "kind": "mayoreo",
       "cadence": "diaria",
-      "dataDate": "2026-12-22",
-      "fetchedAt": "2026-12-23T06:26:30.206Z",
+      "dataDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T06:37:08.018Z",
       "status": "ok",
       "error": null
     },
@@ -101,7 +101,7 @@
         "chedraui": 17,
         "la_comer": 25.4,
         "mercado_publico": 25,
-        "central_abastos": 40.77
+        "central_abastos": 36.92
       },
       "prevPrices": {
         "walmart_express": 21,
@@ -111,13 +111,9 @@
         "chedraui": 14.5,
         "la_comer": 26.9,
         "mercado_publico": 22.5,
-        "central_abastos": 34.62
+        "central_abastos": 40.77
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 56
-        },
         {
           "date": "2026-12-04",
           "price": 56
@@ -169,6 +165,10 @@
         {
           "date": "2026-12-22",
           "price": 40.77
+        },
+        {
+          "date": "2026-12-23",
+          "price": 36.92
         }
       ],
       "detail": {
@@ -237,11 +237,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Tomate Saladette",
           "presentation": "Caja de 12 kg. / Caja de 13 kg. / Caja de 25 kg.",
-          "min": 32,
-          "max": 66.67,
+          "min": 28,
+          "max": 60.83,
           "n": 3
         }
       }
@@ -260,7 +260,7 @@
         "chedraui": 26.5,
         "la_comer": 32.9,
         "mercado_publico": 28,
-        "central_abastos": 16
+        "central_abastos": 17
       },
       "prevPrices": {
         "walmart_express": 42,
@@ -270,13 +270,9 @@
         "chedraui": 25.5,
         "la_comer": 34.9,
         "mercado_publico": 21,
-        "central_abastos": 15
+        "central_abastos": 16
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 19
-        },
         {
           "date": "2026-12-04",
           "price": 19
@@ -328,6 +324,10 @@
         {
           "date": "2026-12-22",
           "price": 16
+        },
+        {
+          "date": "2026-12-23",
+          "price": 17
         }
       ],
       "detail": {
@@ -396,11 +396,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Cebolla Bola",
           "presentation": "Arpilla de 30 kg.",
           "min": 14,
-          "max": 32,
+          "max": 34,
           "n": 1
         }
       }
@@ -419,7 +419,7 @@
         "chedraui": 22,
         "la_comer": 25.9,
         "mercado_publico": 20,
-        "central_abastos": 7.5
+        "central_abastos": 8.33
       },
       "prevPrices": {
         "walmart_express": 24.9,
@@ -429,13 +429,9 @@
         "chedraui": 23,
         "la_comer": 25.905,
         "mercado_publico": 25,
-        "central_abastos": 8.33
+        "central_abastos": 7.5
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 7.5
-        },
         {
           "date": "2026-12-04",
           "price": 8.33
@@ -487,6 +483,10 @@
         {
           "date": "2026-12-22",
           "price": 7.5
+        },
+        {
+          "date": "2026-12-23",
+          "price": 8.33
         }
       ],
       "detail": {
@@ -555,11 +555,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Lechuga Romanita grande",
           "presentation": "Docena",
-          "min": 6.67,
-          "max": 8.33,
+          "min": 7.5,
+          "max": 9.17,
           "n": 1
         }
       }
@@ -591,10 +591,6 @@
         "central_abastos": 30
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 28
-        },
         {
           "date": "2026-12-04",
           "price": 28
@@ -645,6 +641,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 30
+        },
+        {
+          "date": "2026-12-23",
           "price": 30
         }
       ],
@@ -714,11 +714,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Papa Alpha",
           "presentation": "Arpilla de 50 kg.",
           "min": 29,
-          "max": 32,
+          "max": 31,
           "n": 1
         }
       }
@@ -848,10 +848,6 @@
       },
       "history": [
         {
-          "date": "2026-12-03",
-          "price": 40
-        },
-        {
           "date": "2026-12-04",
           "price": 40
         },
@@ -901,6 +897,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 30
+        },
+        {
+          "date": "2026-12-23",
           "price": 30
         }
       ],
@@ -970,7 +970,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Chile Serrano",
           "presentation": "Arpilla de 30 kg.",
           "min": 24,
@@ -1006,10 +1006,6 @@
         "central_abastos": 23
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 35
-        },
         {
           "date": "2026-12-04",
           "price": 35
@@ -1060,6 +1056,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 23
+        },
+        {
+          "date": "2026-12-23",
           "price": 23
         }
       ],
@@ -1130,7 +1130,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Chile Jalapeño",
           "presentation": "Arpilla de 30 kg.",
           "min": 17,
@@ -1166,10 +1166,6 @@
         "central_abastos": 7.16
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 6.96
-        },
         {
           "date": "2026-12-04",
           "price": 6.96
@@ -1220,6 +1216,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 7.16
+        },
+        {
+          "date": "2026-12-23",
           "price": 7.16
         }
       ],
@@ -1289,7 +1289,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Zanahoria mediana",
           "presentation": "Arpilla de 24 kg. / Arpilla de 25 kg.",
           "min": 6,
@@ -1312,7 +1312,7 @@
         "chedraui": 26,
         "la_comer": 36.9,
         "mercado_publico": 30,
-        "central_abastos": 10.91
+        "central_abastos": 11.36
       },
       "prevPrices": {
         "walmart_express": 24,
@@ -1322,13 +1322,9 @@
         "chedraui": 22.5,
         "la_comer": 26.9,
         "mercado_publico": 23.5,
-        "central_abastos": 11.36
+        "central_abastos": 10.91
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 9.55
-        },
         {
           "date": "2026-12-04",
           "price": 9.55
@@ -1380,6 +1376,10 @@
         {
           "date": "2026-12-22",
           "price": 10.91
+        },
+        {
+          "date": "2026-12-23",
+          "price": 11.36
         }
       ],
       "detail": {
@@ -1448,11 +1448,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Pepino",
           "presentation": "Caja de 22 kg.",
-          "min": 9.09,
-          "max": 11.82,
+          "min": 10.45,
+          "max": 12.27,
           "n": 1
         }
       }
@@ -1471,7 +1471,7 @@
         "chedraui": 32.5,
         "la_comer": 34.9,
         "mercado_publico": 25,
-        "central_abastos": 9.2
+        "central_abastos": 8.4
       },
       "prevPrices": {
         "walmart_express": 36.9,
@@ -1481,13 +1481,9 @@
         "chedraui": 33.45,
         "la_comer": 38.9,
         "mercado_publico": 27.5,
-        "central_abastos": 8
+        "central_abastos": 9.2
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 21.6
-        },
         {
           "date": "2026-12-04",
           "price": 19.2
@@ -1539,6 +1535,10 @@
         {
           "date": "2026-12-22",
           "price": 9.2
+        },
+        {
+          "date": "2026-12-23",
+          "price": 8.4
         }
       ],
       "detail": {
@@ -1607,11 +1607,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Calabacita Italiana",
           "presentation": "Caja de 25 kg.",
-          "min": 8,
-          "max": 10,
+          "min": 7.2,
+          "max": 9.6,
           "n": 1
         }
       }
@@ -1630,7 +1630,7 @@
         "chedraui": 39.9,
         "la_comer": 41.4,
         "mercado_publico": 32.5,
-        "central_abastos": 15
+        "central_abastos": 14
       },
       "prevPrices": {
         "walmart_express": 64,
@@ -1640,13 +1640,9 @@
         "chedraui": 29.5,
         "la_comer": 42.9,
         "mercado_publico": 28,
-        "central_abastos": 16
+        "central_abastos": 15
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 14
-        },
         {
           "date": "2026-12-04",
           "price": 14
@@ -1698,6 +1694,10 @@
         {
           "date": "2026-12-22",
           "price": 15
+        },
+        {
+          "date": "2026-12-23",
+          "price": 14
         }
       ],
       "detail": {
@@ -1766,11 +1766,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Brócoli",
           "presentation": "Kilogramo",
-          "min": 14,
-          "max": 17,
+          "min": 13,
+          "max": 16,
           "n": 1
         }
       }
@@ -1802,10 +1802,6 @@
         "central_abastos": 7.5
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 8.33
-        },
         {
           "date": "2026-12-04",
           "price": 8.33
@@ -1856,6 +1852,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 7.5
+        },
+        {
+          "date": "2026-12-23",
           "price": 7.5
         }
       ],
@@ -1925,7 +1925,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Elote grande",
           "presentation": "Docena",
           "min": 6.67,
@@ -1948,7 +1948,7 @@
         "chedraui": 59,
         "la_comer": 98.5,
         "mercado_publico": 73,
-        "central_abastos": 33.33
+        "central_abastos": 34.44
       },
       "prevPrices": {
         "walmart_express": 64,
@@ -1958,13 +1958,9 @@
         "chedraui": 60.5,
         "la_comer": 98.5,
         "mercado_publico": 80,
-        "central_abastos": 34.44
+        "central_abastos": 33.33
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 35.56
-        },
         {
           "date": "2026-12-04",
           "price": 35.56
@@ -2016,6 +2012,10 @@
         {
           "date": "2026-12-22",
           "price": 33.33
+        },
+        {
+          "date": "2026-12-23",
+          "price": 34.44
         }
       ],
       "detail": {
@@ -2084,11 +2084,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Aguacate Hass",
           "presentation": "Caja de 9 kg.",
-          "min": 31.11,
-          "max": 36.67,
+          "min": 32.22,
+          "max": 37.78,
           "n": 1
         }
       }
@@ -2107,7 +2107,7 @@
         "chedraui": 35.45,
         "la_comer": 49.9,
         "mercado_publico": 30,
-        "central_abastos": 18.95
+        "central_abastos": 19.47
       },
       "prevPrices": {
         "walmart_express": 40,
@@ -2117,13 +2117,9 @@
         "chedraui": 34.9,
         "la_comer": 45.9,
         "mercado_publico": 40,
-        "central_abastos": 19.47
+        "central_abastos": 18.95
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 15.79
-        },
         {
           "date": "2026-12-04",
           "price": 15.79
@@ -2175,6 +2171,10 @@
         {
           "date": "2026-12-22",
           "price": 18.95
+        },
+        {
+          "date": "2026-12-23",
+          "price": 19.47
         }
       ],
       "detail": {
@@ -2243,7 +2243,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Limón c/semilla # 3 / Limón c/semilla # 4 / Limón c/semilla # 5",
           "presentation": "Arpilla de 19 kg. / Caja de 20 kg.",
           "min": 10,
@@ -2279,10 +2279,6 @@
         "central_abastos": 48.355000000000004
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 46.95
-        },
         {
           "date": "2026-12-04",
           "price": 46.95
@@ -2333,6 +2329,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 48.355000000000004
+        },
+        {
+          "date": "2026-12-23",
           "price": 48.355000000000004
         }
       ],
@@ -2402,7 +2402,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Manzana Red Delicious",
           "presentation": "Caja de 19 kg. / Caja de 17 kg.",
           "min": 36.84,
@@ -2438,10 +2438,6 @@
         "central_abastos": 12.780000000000001
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 9.725
-        },
         {
           "date": "2026-12-04",
           "price": 9.725
@@ -2492,6 +2488,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 12.780000000000001
+        },
+        {
+          "date": "2026-12-23",
           "price": 12.780000000000001
         }
       ],
@@ -2561,7 +2561,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Plátano Chiapas / Plátano Tabasco",
           "presentation": "Caja de 18 kg.",
           "min": 10,
@@ -2584,7 +2584,7 @@
         "chedraui": null,
         "la_comer": 39.9,
         "mercado_publico": 25,
-        "central_abastos": 7.2
+        "central_abastos": 7.5
       },
       "prevPrices": {
         "walmart_express": 42,
@@ -2597,10 +2597,6 @@
         "central_abastos": 7.2
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 7.5
-        },
         {
           "date": "2026-12-04",
           "price": 7.3
@@ -2652,6 +2648,10 @@
         {
           "date": "2026-12-22",
           "price": 7.2
+        },
+        {
+          "date": "2026-12-23",
+          "price": 7.5
         }
       ],
       "detail": {
@@ -2715,11 +2715,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Naranja Valencia mediana",
           "presentation": "Kilogramo",
           "min": 7,
-          "max": 7.5,
+          "max": 8,
           "n": 1
         }
       }
@@ -2897,7 +2897,7 @@
         "chedraui": 131.9383259911894,
         "la_comer": 175.99118942731278,
         "mercado_publico": 154.1850220264317,
-        "central_abastos": 38.75
+        "central_abastos": 41.25
       },
       "prevPrices": {
         "walmart_express": 171.80616740088104,
@@ -2907,13 +2907,9 @@
         "chedraui": 151.98237885462552,
         "la_comer": 153.9647577092511,
         "mercado_publico": 176.21145374449338,
-        "central_abastos": 40
+        "central_abastos": 38.75
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 56.25
-        },
         {
           "date": "2026-12-04",
           "price": 58.75
@@ -2965,6 +2961,10 @@
         {
           "date": "2026-12-22",
           "price": 38.75
+        },
+        {
+          "date": "2026-12-23",
+          "price": 41.25
         }
       ],
       "detail": {
@@ -3033,11 +3033,11 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Fresa",
           "presentation": "Caja de 8 kg.",
-          "min": 36.25,
-          "max": 41.25,
+          "min": 37.5,
+          "max": 43.75,
           "n": 1
         }
       }
@@ -3069,10 +3069,6 @@
         "central_abastos": 87.5
       },
       "history": [
-        {
-          "date": "2026-12-03",
-          "price": 81.25
-        },
         {
           "date": "2026-12-04",
           "price": 81.25
@@ -3123,6 +3119,10 @@
         },
         {
           "date": "2026-12-22",
+          "price": 87.5
+        },
+        {
+          "date": "2026-12-23",
           "price": 87.5
         }
       ],
@@ -3182,7 +3182,7 @@
         },
         "central_abastos": {
           "source": "sniim",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "variety": "Uva sin semilla",
           "presentation": "Caja de 8 kg.",
           "min": 85,
