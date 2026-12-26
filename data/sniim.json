@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-25T06:51:10.429Z",
-  "url": "https://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=12%2F12%2F2026&fechaFinal=25%2F12%2F2026&ProductoId=-1&OrigenId=-1&DestinoId=100&PreciosPorId=2&RegistrosPorPagina=5000",
+  "fetchedAt": "2026-12-26T06:31:39.971Z",
+  "url": "https://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ResultadosConsultaFechaFrutasYHortalizas.aspx?fechaInicio=13%2F12%2F2026&fechaFinal=26%2F12%2F2026&ProductoId=-1&OrigenId=-1&DestinoId=100&PreciosPorId=2&RegistrosPorPagina=5000",
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-25"
+    "from": "2026-12-13",
+    "to": "2026-12-26"
   },
   "dataDate": "2026-12-24",
   "products": {
